@@ -10,7 +10,7 @@ Hosting a Server
 
 Paypal
 
-[Patreon](patreon.com/GruiaYT/posts)
+[Patreon](https://www.patreon.com/GruiaYT)
 
 **Versions**
 
