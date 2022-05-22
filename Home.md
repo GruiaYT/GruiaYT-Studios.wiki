@@ -1,18 +1,17 @@
-**General**
+**Welcome,Here it is the GruiaYT's Studio Wiki**
 
-How to Play
 
-Hosting a Server
+[Hosting a Server](patreon.com/GruiaYT/posts)
 
-[Discord](https://discord.gg/6P5e8XNCm7)
+[Discord Bunker](https://discord.gg/6P5e8XNCm7)
 
-**Support Me**
+**Here you can support me :)**
 
 Paypal
 
 [Patreon](https://www.patreon.com/GruiaYT)
 
-**Versions**
+**Here are the version of my mods/modpacks**
 
 1.12.2 [FORGE]
 
